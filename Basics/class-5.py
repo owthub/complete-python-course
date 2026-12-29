@@ -3,6 +3,7 @@ var2 = 3.14159
 var3 = "Sanjay Kumar"
 var4 = True
 var5 = None
+
 var6 = [ "Apple", "Mango" ]
 var7 = ( "Red", "Blue" )
 var8 = { 1, 2, 4 }
